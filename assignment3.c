@@ -21,12 +21,13 @@ int getLargest(int values[], int size) {
 
 int main (){
 
-    int values[7] = {5,2,7,4,1,6,3};
+    int values[] = {5,2,7,4,1,6,3};
+    int size = sizeof(values) / sizeof(values[0]);
 
-    int largest = getLargest(values, 7);
-    int smallest = getSmallest(values, 7);
-    printf("The largest value in the array is %d\n",largest);
-    printf("The smallest value in the array is %d\n",smallest);
+//    int largest = getLargest(values, size);
+//    int smallest = getSmallest(values, size);
+    printf("The largest value in the array is %d\n",getLargest(values, size));
+    printf("The smallest value in the array is %d\n",getSmallest(values, size));
 
     return 0;
 }
